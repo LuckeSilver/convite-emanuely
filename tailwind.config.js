@@ -1,0 +1,1 @@
+export default {content:['./index.html','./src/**/*.{ts,tsx}'],theme:{extend:{fontFamily:{script:['"Great Vibes"','cursive'],serif:['"Cormorant Garamond"','Georgia','serif']},colors:{navy:'#050b1f',gold:'#e8bd5a',rose:'#b3121f'}}},plugins:[]}

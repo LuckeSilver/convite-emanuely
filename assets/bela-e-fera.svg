@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 650" role="img" aria-labelledby="title">
+<title id="title">Bela e a Fera dançando — silhueta dourada</title>
+<defs>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff4b4"/><stop offset=".28" stop-color="#e8a52d"/><stop offset=".48" stop-color="#fff0a0"/><stop offset=".72" stop-color="#a65b0b"/><stop offset=".88" stop-color="#ffd66b"/><stop offset="1" stop-color="#fff1b5"/></linearGradient>
+ <linearGradient id="shadow" x2=".7" y2="1"><stop stop-color="#09192b"/><stop offset="1" stop-color="#020812"/></linearGradient>
+ <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="5"/></filter>
+ <g id="figures" stroke-linejoin="round" stroke-linecap="round">
+ <!-- Beast: mane, profile, coat and legs -->
+ <path d="M322 90 Q306 80 313 60 Q323 82 350 64 Q382 40 408 57 Q449 43 477 65 L502 84 Q520 67 533 88 L526 100 Q566 109 579 151 Q600 196 568 253 Q539 301 539 335 Q548 385 602 408 Q645 423 657 457 L643 451 Q670 480 657 504 L646 485 Q646 518 623 536 Q627 507 603 490 L566 468 Q539 492 530 541 L526 600 Q542 609 540 619 L475 619 Q465 612 472 596 L480 514 L456 538 L450 516 L430 548 L414 503 L385 417 L358 321 L333 274 L315 226 Q308 211 324 194 L339 180 Q318 174 322 158 L308 151 L312 135 L305 127 L318 113 Q308 104 322 90 Z"/>
+ <!-- Belle: hair, profile, bodice and ball gown -->
+ <path d="M245 269 Q220 289 206 264 Q177 263 176 239 Q153 233 164 210 Q143 199 158 181 Q169 170 181 183 Q170 149 200 132 Q218 119 231 127 Q245 112 260 126 Q270 136 263 147 L278 157 Q286 162 279 173 L287 182 Q288 189 274 193 L271 204 Q275 217 293 224 Q308 213 323 231 L342 250 L328 275 L302 265 L299 292 Q344 307 380 351 Q424 409 447 471 Q465 532 487 599 Q441 618 381 613 Q316 631 247 614 Q192 625 144 603 Q84 604 47 570 Q28 554 25 535 Q88 499 132 452 L113 445 Q149 410 180 381 L167 375 Q219 321 263 300 L268 289 Z"/>
+ <!-- joined arms -->
+ <path d="M229 235 Q242 218 260 232 L307 253 Q322 260 336 244 L357 224 Q369 212 379 224 Q387 236 374 249 L343 282 Q326 297 307 285 L257 262 Q241 268 229 254 Z"/>
+ <path d="M361 247 Q379 264 396 291 Q410 315 393 339 L377 353 L365 336 Q381 318 370 301 L345 274 Z"/>
+ </g>
+ <g id="details" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M268 301 Q220 330 188 390 Q164 433 142 457 Q195 478 243 437 Q282 405 293 345 M300 305 Q349 337 383 399 Q407 442 447 471 M253 330 Q225 407 144 503 Q100 550 74 572 M288 365 Q260 477 190 609 M322 354 Q352 479 381 613 M348 374 Q404 488 438 608"/>
+ <path d="M181 183 Q191 205 178 221 M206 264 Q197 246 212 233 M350 64 Q367 62 379 77 M339 180 L353 190 L365 164 L377 154 M365 164 Q360 151 369 140 M526 100 Q549 114 556 137 M480 514 Q493 477 514 457"/>
+ </g>
+</defs>
+<use href="#figures" fill="none" stroke="#ffb52e" stroke-width="9" opacity=".65" filter="url(#glow)"/>
+<use href="#figures" fill="url(#shadow)" stroke="url(#gold)" stroke-width="3.5"/>
+<use href="#details" stroke="#e8a52d" stroke-width="1.8" opacity=".8"/>
+<path d="M334 121 l8 3 -7 5Z" fill="#ffda7b"/>
+<g fill="#ffd36c"><circle cx="150" cy="532" r="2"/><circle cx="181" cy="553" r="2.5"/><circle cx="216" cy="575" r="1.8"/><circle cx="250" cy="594" r="2"/><circle cx="280" cy="561" r="1.5"/><circle cx="310" cy="588" r="2.5"/><circle cx="333" cy="547" r="1.5"/><circle cx="359" cy="597" r="2"/></g>
+</svg>
